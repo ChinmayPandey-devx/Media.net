@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-media-blue: #1D4E89;
+  --color-media-blue-light: #2A5FA5;
+  --color-media-accent: #F5821F;
+  --color-media-bg: #F7F8FA;
+  
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+body {
+  background-color: var(--color-media-bg);
+  font-family: var(--font-sans);
+}
